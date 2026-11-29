@@ -5,7 +5,8 @@
 *.sketch
 *.fig
 *.xd
-
+AGENTS.md
+CLAUDE.md
 # Dependencies
 node_modules/
 .pnp/
