@@ -102,7 +102,7 @@ p {
   color: #141414;
 }
 
-@media (min-width: 500px) {
+@media (min-width: 31em) {
   .profile-box {
     padding: 3.2rem;
   }
