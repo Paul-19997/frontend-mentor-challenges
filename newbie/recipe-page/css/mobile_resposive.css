@@ -1,0 +1,19 @@
+/*384px*/
+@media (max-width: 24em) {
+  body {
+    background-color: #302d2c;
+  }
+  .container {
+    padding: 0;
+    margin: 0 auto;
+    border-radius: 0;
+  }
+  .mobile-container {
+    padding: 3.3rem;
+    padding-top: 0;
+  }
+
+  .header-img {
+    border-radius: 0;
+  }
+}
